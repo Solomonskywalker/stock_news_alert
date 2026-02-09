@@ -11,7 +11,7 @@ from twilio.rest import Client
 NEWS_URL = "https://newsapi.org/v2/everything"
 TICKER_SYMBOL = "TSLA"
 COMPANY_NAME = "Tesla Inc"
-DATE = "2026-02-02"
+DATE = (datetime.now() - timedelta(days=1)).strftime("%Y-%m-%d")
 SORT_BY = "popularity"
 LANGUAGE = "en"
 
