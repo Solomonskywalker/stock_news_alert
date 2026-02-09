@@ -26,9 +26,12 @@ def news_alert():
     client = Client(account_sid, auth_token)
 
 
-    ticker = yfinance.Ticker(COMPANY_NAME)
+    ticker = yfinance.Ticker(TICKER_SYMBOL)
 
     df = ticker.history(period="3d")
+
+    if df.empty:
+        return "No Stock data found"
 
 
     ## STEP 1: Use https://www.alphavantage.co/documentation/#daily
