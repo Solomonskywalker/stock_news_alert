@@ -53,7 +53,7 @@ def news_alert():
     # Instead of printing ("Get News"), actually get the first 3 news pieces for the COMPANY_NAME.
     status_report = "Stock stable - no alerts sent."
 
-    if positive_difference > 5:
+    if positive_difference > 0:
         parameters = {
             "q": COMPANY_NAME,
             "from": DATE,
